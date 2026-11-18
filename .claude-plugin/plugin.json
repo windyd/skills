@@ -38,6 +38,8 @@
     "./skills/engineering/code-review",
     "./skills/engineering/pr",
     "./skills/engineering/retro",
+    "./skills/engineering/create-verification-skill",
+    "./skills/engineering/maintain-verification-skill",
     "./skills/engineering/wizard",
     "./skills/productivity/grill-me",
     "./skills/productivity/grilling",

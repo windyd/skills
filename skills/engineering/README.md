@@ -17,6 +17,8 @@ Reachable only when you type them (Claude Code: `disable-model-invocation: true`
 - **[implement-spec](./implement-spec/SKILL.md)**: Implement a whole spec on one integration branch. Works the tickets as a task graph, running implementer subagents across the ready frontier for maximum concurrency, then closes out with `/code-review`.
 - **[wayfinder](./wayfinder/SKILL.md)**: Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on the issue tracker, resolved one at a time until the way to the destination is clear.
 - **[retro](./retro/SKILL.md)**: Suggest improvements to the coding agent's environment (navigation, automated checks, coding standards, steering files, tooling) after a session, most severe first.
+- **[create-verification-skill](./create-verification-skill/SKILL.md)**: Create and prove a project-local skill that exercises the app through its real user-facing interfaces.
+- **[maintain-verification-skill](./maintain-verification-skill/SKILL.md)**: Review an existing verification skill against source and live runs, then correct drift in its feature map or harness.
 
 ## Model-invoked
 

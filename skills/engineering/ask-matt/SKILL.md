@@ -51,6 +51,11 @@ A starting situation that generates work, then merges onto the main flow.
 
   When the map clears, **it hands off, it doesn't build**: merge onto the main flow at **`/to-spec`**, which collapses the map's linked decisions into a buildable plan, then `/to-tickets` and `/implement` as usual. Looping the map straight into `/implement` skips that collapse and throws the linked detail away, so go straight to `/implement` only when the effort turned out genuinely small.
 
+## App verification
+
+- **`/create-verification-skill`** sets up a project-local skill for driving the real app. It seeds a feature map and proves one mapped journey from launch through teardown.
+- **`/maintain-verification-skill`** audits an existing verification skill as the app changes. It checks every mapped feature against source and live behavior and re-proves any harness corrections.
+
 ## Codebase health
 
 Not feature work, just upkeep.
