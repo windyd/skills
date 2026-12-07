@@ -19,6 +19,8 @@ Reachable only when you type them (Claude Code: `disable-model-invocation: true`
 - **[retro](./retro/SKILL.md)**: Suggest improvements to the coding agent's environment (navigation, automated checks, coding standards, steering files, tooling) after a session, most severe first.
 - **[create-verification-skill](./create-verification-skill/SKILL.md)**: Create and prove a project-local skill that exercises the app through its real user-facing interfaces.
 - **[maintain-verification-skill](./maintain-verification-skill/SKILL.md)**: Review an existing verification skill against source and live runs, then correct drift in its feature map or harness.
+- **[create-formal-verification-skill](./create-formal-verification-skill/SKILL.md)**: Formally verify a property and package the check as a project-local skill.
+- **[maintain-formal-verification-skill](./maintain-formal-verification-skill/SKILL.md)**: Update formal checks as the covered code changes and identify which failures expose product bugs.
 
 ## Model-invoked
 

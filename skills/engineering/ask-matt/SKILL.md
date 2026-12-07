@@ -56,6 +56,11 @@ A starting situation that generates work, then merges onto the main flow.
 - **`/create-verification-skill`** sets up a project-local skill for driving the real app. It seeds a feature map and proves one mapped journey from launch through teardown.
 - **`/maintain-verification-skill`** audits an existing verification skill as the app changes. It checks every mapped feature against source and live behavior and re-proves any harness corrections.
 
+## Formal verification
+
+- **`/create-formal-verification-skill`** checks a property such as an invariant or an ordering guarantee and packages the check as a project-local skill.
+- **`/maintain-formal-verification-skill`** resyncs an existing formal check after the covered code changes and identifies drift and product bugs.
+
 ## Codebase health
 
 Not feature work, just upkeep.

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Maintain Formal Verification Skill"
+  short_description: "Resync formal checks with the code they cover"
+policy:
+  allow_implicit_invocation: false

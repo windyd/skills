@@ -206,6 +206,8 @@ Skills I use daily for code work.
 - **[retro](./skills/engineering/retro/SKILL.md)**: Suggest improvements to the coding agent's environment (navigation, automated checks, coding standards, steering files, tooling) after a session, most severe first.
 - **[create-verification-skill](./skills/engineering/create-verification-skill/SKILL.md)**: Create and prove a project-local skill that exercises the app through its real user-facing interfaces.
 - **[maintain-verification-skill](./skills/engineering/maintain-verification-skill/SKILL.md)**: Review an existing verification skill against source and live runs, then correct drift in its feature map or harness.
+- **[create-formal-verification-skill](./skills/engineering/create-formal-verification-skill/SKILL.md)**: Formally verify a property and package the check as a project-local skill.
+- **[maintain-formal-verification-skill](./skills/engineering/maintain-formal-verification-skill/SKILL.md)**: Update formal checks as the covered code changes and identify which failures expose product bugs.
 
 **Model-invoked**
 
@@ -220,6 +222,8 @@ Skills I use daily for code work.
 - **[wizard](./skills/engineering/wizard/SKILL.md)**: Generate an interactive bash wizard that walks a human through steps only they can perform: provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover.
 
 The two verification skills come from Lauren Tan's [pstack](https://github.com/cursor/plugins/tree/93b916d4a1e806507e22f4716b352fa91f2b227e/pstack), pinned to commit `93b916d4a1e806507e22f4716b352fa91f2b227e`. Both include the upstream MIT license and support project-local skill paths for Codex, Claude Code, and Cursor. The creation skill includes the upstream feature map example.
+
+The two formal verification skills come from Lauren Tan's [pstack](https://github.com/cursor/plugins/tree/dc596cc050ee187d0a3d67360e764e4c8238f543/pstack) and include the upstream MIT license.
 
 ### Productivity
 

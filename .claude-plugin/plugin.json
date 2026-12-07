@@ -40,6 +40,8 @@
     "./skills/engineering/retro",
     "./skills/engineering/create-verification-skill",
     "./skills/engineering/maintain-verification-skill",
+    "./skills/engineering/create-formal-verification-skill",
+    "./skills/engineering/maintain-formal-verification-skill",
     "./skills/engineering/wizard",
     "./skills/productivity/grill-me",
     "./skills/productivity/grilling",
