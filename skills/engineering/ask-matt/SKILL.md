@@ -60,6 +60,7 @@ A starting situation that generates work, then merges onto the main flow.
 
 - **`/create-formal-verification-skill`** checks a property such as an invariant or an ordering guarantee and packages the check as a project-local skill.
 - **`/maintain-formal-verification-skill`** resyncs an existing formal check after the covered code changes and identifies drift and product bugs.
+- **`/statechart`** turns a TLA+ model or Lean 4 proof into Mermaid, with the shortest paths to invariant violations or unproven steps.
 
 ## Codebase health
 

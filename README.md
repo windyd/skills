@@ -208,6 +208,7 @@ Skills I use daily for code work.
 - **[maintain-verification-skill](./skills/engineering/maintain-verification-skill/SKILL.md)**: Review an existing verification skill against source and live runs, then correct drift in its feature map or harness.
 - **[create-formal-verification-skill](./skills/engineering/create-formal-verification-skill/SKILL.md)**: Formally verify a property and package the check as a project-local skill.
 - **[maintain-formal-verification-skill](./skills/engineering/maintain-formal-verification-skill/SKILL.md)**: Update formal checks as the covered code changes and identify which failures expose product bugs.
+- **[statechart](./skills/engineering/statechart/SKILL.md)**: Check TLA+ models or Lean 4 proofs and draw their states, counterexamples, or proof dependencies in Mermaid.
 
 **Model-invoked**
 
@@ -223,7 +224,7 @@ Skills I use daily for code work.
 
 The two verification skills come from Lauren Tan's [pstack](https://github.com/cursor/plugins/tree/93b916d4a1e806507e22f4716b352fa91f2b227e/pstack), pinned to commit `93b916d4a1e806507e22f4716b352fa91f2b227e`. Both include the upstream MIT license and support project-local skill paths for Codex, Claude Code, and Cursor. The creation skill includes the upstream feature map example.
 
-The two formal verification skills come from Lauren Tan's [pstack](https://github.com/cursor/plugins/tree/dc596cc050ee187d0a3d67360e764e4c8238f543/pstack) and include the upstream MIT license.
+The two formal verification skills and `statechart` come from Lauren Tan's [pstack](https://github.com/cursor/plugins/tree/dc596cc050ee187d0a3d67360e764e4c8238f543/pstack) and include the upstream MIT license.
 
 ### Productivity
 

@@ -23,4 +23,4 @@ That depends on what the tool checks. A model checker establishes the result for
 
 ## Where it fits
 
-Use this to establish the first check for a property. Use `maintain-formal-verification-skill` when later changes affect the covered code. [Skill map](https://aihero.dev/skills-ask-matt)
+Use this to establish the first check for a property. Use `maintain-formal-verification-skill` when later changes affect the covered code. For TLA+ results, invoke `statechart` to see the state transitions or a counterexample path. [Skill map](https://aihero.dev/skills-ask-matt)

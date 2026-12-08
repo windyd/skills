@@ -21,6 +21,7 @@ Reachable only when you type them (Claude Code: `disable-model-invocation: true`
 - **[maintain-verification-skill](./maintain-verification-skill/SKILL.md)**: Review an existing verification skill against source and live runs, then correct drift in its feature map or harness.
 - **[create-formal-verification-skill](./create-formal-verification-skill/SKILL.md)**: Formally verify a property and package the check as a project-local skill.
 - **[maintain-formal-verification-skill](./maintain-formal-verification-skill/SKILL.md)**: Update formal checks as the covered code changes and identify which failures expose product bugs.
+- **[statechart](./statechart/SKILL.md)**: Check TLA+ models or Lean 4 proofs and draw their states, counterexamples, or proof dependencies in Mermaid.
 
 ## Model-invoked
 
